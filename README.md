@@ -68,14 +68,21 @@ fake-news-detection/
 ├── app.py
 └── templates/
       └── index.html
+      
 ⚙️ Installation & Setup
+
 1️⃣ Clone the Repository
 git clone <your-repo-link>
+
 cd fake-news-detection
+
 2️⃣ Install Required Packages
+
 pip install pandas numpy scikit-learn nltk flask
+
 3️⃣ Train the Model (Optional if model.pkl exists)
 python train_model.py
+
 4️⃣ Run the Flask App
 python app.py
 
