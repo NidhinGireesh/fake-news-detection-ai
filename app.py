@@ -28,11 +28,13 @@ def predict():
     probability = model.predict_proba(vectorized)
 
     if prediction[0] == 1:
-        result = f"Real News (Confidence: {probability[0][1]*100:.2f}%)"
+        result = "Real News"
+        confidence = f"{probability[0][1]*100:.1f}"
     else:
-        result = f"Fake News (Confidence: {probability[0][0]*100:.2f}%)"
+        result = "Fake News"
+        confidence = f"{probability[0][0]*100:.1f}"
 
-    return render_template('index.html', prediction_text=result)
+    return render_template('index.html', prediction_text=result, confidence=confidence, news_text=input_text)
 
 if __name__ == "__main__":
     app.run(debug=True)
